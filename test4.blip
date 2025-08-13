@@ -1,0 +1,8 @@
+var x 42
+text "output x -- " output x text \n
+set x + x 1 //some random shit
+//more random shit
+//even more random shit
+text "after increment, output x -- " output x text \n 
+text "output ~ x -- " output ~ x text \n
+text "Hello World\n"
